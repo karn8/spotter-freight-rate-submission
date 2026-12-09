@@ -2,6 +2,12 @@
 
 Predict posted freight prices with a lookup baseline and histogram gradient boosting. The notebook includes the data audit, the weight histogram, three chronological backtests, and the final export. The selected boosted model achieved $137.25 MAE and 5.75% MAPE over 28,890 validation loads.
 
+## Exploratory data analysis
+
+The figure shows posted rates by trip distance, median dollars per mile by mileage band, and the overlap between positive weights and the magnitudes of negative weights. The plots use the January-August 2025 training rows.
+
+![Freight price versus distance, median dollars per mile by distance band, and positive versus negative weight magnitudes](eda-plots.png)
+
 ## Run the project
 
 Use Python 3.11 or newer. From this directory, inside your active virtual environment, install the dependencies and launch JupyterLab.
